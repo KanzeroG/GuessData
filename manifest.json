@@ -1,6 +1,6 @@
 {
-  "version": "data-v6",
-  "vocabSize": 12000,
+  "version": "data-v7",
+  "vocabSize": 12300,
   "totalAnswers": 1000,
   "rankBytes": 2,
   "byteOrder": "little"
